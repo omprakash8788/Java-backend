@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Common/Common.iml" filepath="$PROJECT_DIR$/Common/Common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java-Learning.iml" filepath="$PROJECT_DIR$/.idea/Java-Learning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson4/Lesson4.iml" filepath="$PROJECT_DIR$/Lesson4/Lesson4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson4-Assignment/Lesson4-Assignment.iml" filepath="$PROJECT_DIR$/Lesson4-Assignment/Lesson4-Assignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson5/Lesson5.iml" filepath="$PROJECT_DIR$/Lesson5/Lesson5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson5a/Lesson5a.iml" filepath="$PROJECT_DIR$/Lesson5a/Lesson5a.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson6/Lesson6.iml" filepath="$PROJECT_DIR$/Lesson6/Lesson6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lesson6-assignment/Lesson6-assignment.iml" filepath="$PROJECT_DIR$/Lesson6-assignment/Lesson6-assignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-developer-course/java-developer-course.iml" filepath="$PROJECT_DIR$/java-developer-course/java-developer-course.iml" />
+    </modules>
+  </component>
+</project>
